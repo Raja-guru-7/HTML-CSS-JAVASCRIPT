@@ -1,0 +1,466 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+:root {
+  --main-color: #deab5f;
+  --priamary-color: #313e2e;
+
+
+}
+
+/* utility */
+button{
+  padding: 10px 30px;
+  background-color: var(--main-color);
+  border: none;
+  cursor: pointer;
+}
+
+/* resets */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: black;
+}
+
+/* nav */
+nav{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: white;
+   font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  padding: 15px;
+}
+
+li{
+  display: inline;
+  list-style: none;
+}
+
+li a{
+  color: white;
+  text-decoration: none;
+  margin-left: 40px;
+  padding-bottom: 5px;
+}
+
+li a:hover{
+  border-bottom: 2px solid var(--main-color);
+  transition: 0.3s;
+}
+
+/* nav end */
+
+/* header */
+.header{
+  background-image: url(images/pexels-nao-triponez-129207.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+   font-family: "Bebas Neue", sans-serif;
+  font-weight: normal;
+  font-style: normal;
+  color: white;
+  text-align: center;
+  /* flex box */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+}
+
+.main-headings{
+  position: absolute;
+  top: 7rem;
+  font-size: 4rem;
+  word-spacing: 10px;
+
+}
+
+
+.primary-heading{
+  position: absolute;
+  bottom: 4rem;
+  font-size: 4rem;
+  word-spacing: 10px;
+  margin-bottom: -40px;
+}
+
+.main-btn{
+  position: absolute;
+  bottom: 2rem;
+  padding: 10px 30px;
+  margin-top: 20px;
+  background: var(--main-color);
+  /* background: transparent; */
+  transform: translateY(60px);
+}
+
+
+
+/* our story starts */
+
+#our-story{
+  height: 100vh;
+  margin-top: 15%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.img{
+  width: 400px;
+  height: 400px;
+  background:url(images/pexels-chitokan-2183027-removebg-preview.png);
+  background-size: cover;
+  background-position: center;
+
+}
+
+
+.title-style{
+  display: flex;
+  align-items: center;
+}
+
+
+.title{
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 4rem;
+  color: white;
+  transform: translateX(-100px);
+  
+}
+
+.line{
+  width: 100px;
+  height: 2px;
+  background: white;
+  transform: translateX(-120px);
+}
+
+.section-content p{
+  max-width: 500px;
+  color: white;
+  line-height: 20px;
+  margin: 20px 0;
+  font-family: "Bebas Neue", sans-serif;
+}
+
+/* our story ends */
+
+
+/* coffee starts */
+.coffee-container{
+  height: 100vh;
+  margin-top: 10rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+}
+
+
+
+.img-twoo{
+width:100%;
+    max-width:400px;
+    height:auto;
+}
+
+.title-two{
+  font-size: 4rem;
+  font-family: "Bebas Neue", sans-serif;
+  color: white;
+  font-weight: normal;
+}
+
+.content-section p{
+  color: white;
+  max-width: 500px;
+  margin-top: 20px;
+  font-family: "Bebas Neue", sans-serif;
+  word-spacing: 5px;
+  padding-bottom: 20px;
+
+}
+
+
+
+/* coffee ends */
+
+
+.products{
+  margin-top: 5rem;
+  color: white;
+}
+
+.title-three{
+  font-size: 4rem;
+  margin : 10rem 0;
+  font-family: "Bebas Neue", sans-serif;
+  /* margin-top: 10rem;
+  margin-bottom: 10rem; */
+  /* align-self: center; */
+  text-align: center;
+}
+
+.btn-two{
+    display: block;
+    margin: 20px auto;
+    transition-property: all;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-in-out;
+}
+.btn-two:hover{
+  background-color: bisque;
+  
+
+
+}
+
+.btn-two:active{
+  animation-name: InAndOut;
+  animation-duration: 1s;
+}
+
+
+
+
+
+@keyframes InAndOut{
+  0%{
+    transform: scale(0.3);
+
+  }
+  50%{
+    transform: scale(0.7);
+    background-color: teal;
+
+  }
+  100%{
+    transform: scale(1);
+    boder-radius: 50%;
+  }
+}
+
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.card{
+  border : 2px solid var(--main-color);
+  padding: 0 20px;
+  height: 400px;
+  width: 300px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 5px;
+  position: relative;
+  margin-bottom: 4rem;
+  
+  padding-top: 70px;
+
+}
+
+.card-img{
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: -60px;
+  
+}
+
+.img-one{
+  background: url(images/1\ cup.png);
+  background-position: center;
+  background-size: cover;
+}
+.img-2{
+  background: url(images/3\ cup.png);
+  background-position: center;
+  background-size: cover;
+}
+.img-three{
+  background: url(images/4\ cup.png);
+  background-position: center;
+  background-size: cover;
+}
+
+
+.card-title{
+  color:white;
+  margin-top: 10px;
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.card .items p{
+  color: white;
+  font-family: "Bebas Neue", sans-serif;
+  margin: 20px 0;
+}
+
+/* products ends */
+
+
+/* footer starts */
+
+footer{
+  height: 50vh;
+  display: flex;
+  justify-content: space-evenly;
+  color: white;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 40px;
+
+  font-family: "Bebas Neue", sans-serif;
+
+}
+
+footer .container{
+  margin: 20px;
+  max-width: 300px;
+  text-align: center;
+
+}
+
+footer .heading-info{
+  margin-bottom: 20px;
+
+}
+
+footer p{
+  line-height: 25px;
+}
+
+
+span{
+  color: var(--main-color)
+}
+
+
+hr{
+   width: 80%;
+    border: none;
+    border-top: 2px solid var(--main-color);
+    margin: 50px 0 20px;
+ 
+}
+.para{
+  text-align: center;
+  color: white;
+   font-family: "Bebas Neue", sans-serif;
+   margin: 0px;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    width:100%;
+}
+
+/* project ends */
+
+
+/* responsive */
+
+@media only screen and (max-width: 768px) {
+  .main-headings,
+  .primary-heading{
+    font-size: 2.5rem;
+  }
+  #our-story{
+    text-align: center;
+
+  }
+
+  #our-story .title{
+    transform: translateX(0px);
+    text-align: center;
+  }
+
+  #our-story .line{
+    display: none;
+  }
+  .section-content{
+    text-align: center;
+
+  }
+
+  .section-content p{
+    font-size: 01rem;
+    padding: 20px;
+  }
+
+  #our-story .img-container .img{
+    width: 70%;
+    text-align: center;
+    margin: 0 auto;
+
+  }
+  .coffee-container .img-container{
+    margin: 5rem;
+    width: 50%;
+
+  }
+
+
+.title{
+  margin : 0 auto;
+}
+
+  .title-two{
+    border: 10px solid red;
+    margin: 0 auto;
+    padding: 10px;
+  }
+  .content-section p{
+    text-align: center;
+    font-size:1rem;
+    word-spacing: 10%;
+    /* margin : 0 auto;
+     */
+     padding: 20px;
+  }
+  .content-section .btn-two{
+    align-items: center;
+  }
+  .coffee-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin: 0 auto; */
+  }
+  .img-twoo{
+    display:flex;
+        justify-content:center;
+        /* align-items: center; */
+  }
+  .img-two{
+    width:90%;
+        max-width:400px;
+        height:auto;
+        padding-left: 30px;
+        padding-top: 50px;
+
+  }
+  
+}
